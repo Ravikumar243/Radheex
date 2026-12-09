@@ -1,0 +1,150 @@
+.worli3-top-markets-container {
+  background-color: #1e2b37;
+  color: #fff;
+  padding: 5px 8px;
+  border-bottom: 1px solid #141f29;
+}
+
+.worli3-top-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 5px;
+}
+
+.worli3-header-title {
+  font-size: 13.5px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  color: #ffffff;
+}
+
+.worli3-rules-btn {
+  font-size: 11.5px;
+  color: #cfd8dc;
+  text-decoration: underline;
+  cursor: pointer;
+  margin-left: 8px;
+  transition: color 0.2s;
+}
+
+.worli3-rules-btn:hover {
+  color: #ffffff;
+}
+
+.worli3-cards-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.worli3-cards-scroll {
+  display: flex;
+  flex-wrap: nowrap;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  gap: 5px;
+  padding-bottom: 1px;
+  width: 100%;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.worli3-cards-scroll::-webkit-scrollbar {
+  display: none;
+}
+
+.worli3-market-card {
+  flex: 0 0 138px;
+  min-width: 138px;
+  height: 58px;
+  background-color: #34383e;
+  border: 1px solid #454b54;
+  border-radius: 3px;
+  padding: 3px 6px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  text-align: center;
+  cursor: pointer;
+  user-select: none;
+  transition: background-color 0.15s, border-color 0.15s;
+}
+
+.worli3-market-card:hover {
+  background-color: #3c4149;
+}
+
+.worli3-market-card.active {
+  background-color: #007399 !important;
+  border: 1.5px solid #00a8d6 !important;
+  box-shadow: 0 0 6px rgba(0, 115, 153, 0.5);
+}
+
+.worli3-market-name {
+  font-size: 11.5px;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: #ffffff;
+  width: 100%;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  line-height: 1.15;
+}
+
+.worli3-market-timer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  font-size: 12.5px;
+  font-weight: 700;
+  color: #ffd600;
+  line-height: 1;
+  font-family: monospace, sans-serif;
+  letter-spacing: 0.5px;
+}
+
+.worli3-stopwatch-icon {
+  flex-shrink: 0;
+}
+
+.worli3-market-time {
+  font-size: 9.5px;
+  font-weight: 600;
+  color: #9e9e9e;
+  text-transform: uppercase;
+  line-height: 1.1;
+  width: 100%;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.worli3-market-card.active .worli3-market-time {
+  color: #ffffff;
+}
+
+.worli3-scroll-btn {
+  background-color: #24374b;
+  color: #ffffff;
+  border: 1px solid #34495e;
+  border-radius: 3px;
+  width: 24px;
+  height: 58px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  margin-left: 5px;
+  flex: 0 0 24px;
+  transition: background-color 0.2s;
+}
+
+.worli3-scroll-btn:hover {
+  background-color: #007399;
+}
+

@@ -1,0 +1,379 @@
+@font-face {
+  font-family: "Casino 3D Marquee Regular";
+  src: url("/fonts/casino-3d-marquee.woff2") format("woff2"),
+    url("/fonts/casino-3d-marquee.ttf") format("truetype"),
+    url("https://db.onlinewebfonts.com/t/3f7725f6e641df6ad0e55c6350983a43.woff2") format("woff2");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Main Worli3 Container */
+.worli3-main-container {
+  width: 100%;
+  background-color: #f1f4f7;
+  color: #212529;
+  font-family: inherit;
+}
+
+/* 1-Click Bet Bar */
+.worli3-coin-bar {
+  background-color: #dee2e6;
+  border-bottom: 1px solid #cfd6dc;
+  padding: 6px 10px;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.worli3-coin-label {
+  font-size: 10.5px;
+  font-weight: 800;
+  line-height: 1.15;
+  color: #1c262f;
+  text-transform: uppercase;
+  max-width: 145px;
+  letter-spacing: 0.2px;
+}
+
+.worli3-reset-btn {
+  background-color: #dc3545;
+  color: #ffffff;
+  border: none;
+  border-radius: 3px;
+  padding: 4px 10px;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 0.15s;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.2);
+}
+
+.worli3-reset-btn:hover {
+  background-color: #c82333;
+}
+
+/* Casino Poker Chips */
+.worli3-casino-chip {
+  width: 40px;
+  height: 40px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  cursor: pointer;
+  user-select: none;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+  flex-shrink: 0;
+}
+
+.worli3-casino-chip:hover {
+  transform: scale(1.08);
+}
+
+/* Neon Green Halo Glow on Active Selected Chip */
+.worli3-casino-chip.chip-active-glow {
+  box-shadow: 0 0 0 2px #00e676, 0 0 10px rgba(0, 230, 118, 0.85);
+  border-radius: 50%;
+}
+
+.worli3-chip-svg {
+  display: block;
+  width: 40px;
+  height: 40px;
+}
+
+.worli3-equal-sign {
+  font-size: 16px;
+  font-weight: 700;
+  color: #2c3e50;
+  margin: 0 2px;
+}
+
+.worli3-chip-group {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.worli3-chip-item-wrap {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+}
+
+.worli3-chip-plus {
+  font-size: 13px;
+  font-weight: 700;
+  color: #2c3e50;
+}
+
+/* Two Column Layout: Tabs on Left, Content on Right */
+.worli3-body-layout {
+  display: flex;
+  width: 100%;
+  background-color: #ffffff;
+  border-bottom: 1px solid #cfd8dc;
+  min-height: 250px;
+}
+
+/* Left Vertical Navigation */
+.worli3-sidebar-tabs {
+  width: 112px;
+  flex: 0 0 112px;
+  background-color: #dee2e6;
+  border-right: 1px solid #ced4da;
+  display: flex;
+  flex-direction: column;
+}
+
+.worli3-tab-item {
+  height: 27px;
+  line-height: 27px;
+  font-size: 12px;
+  font-weight: 600;
+  color: #2c3e50;
+  background-color: #dee2e6;
+  border: none;
+  border-bottom: 1px solid #ced4da;
+  text-align: center;
+  cursor: pointer;
+  padding: 0;
+  margin: 0;
+  transition: background-color 0.15s, color 0.15s;
+}
+
+.worli3-tab-item:hover {
+  background-color: #d2d8de;
+}
+
+.worli3-tab-item.active {
+  background-color: #283647 !important;
+  color: #ffffff !important;
+  font-weight: 700;
+  border-bottom-color: #1f2d3d;
+}
+
+/* Right Content Area */
+.worli3-content-area {
+  flex: 1;
+  padding: 0;
+  background-color: #ffffff;
+  overflow-x: auto;
+  position: relative;
+}
+
+/* Single Grid (7 Columns x 2 Rows) */
+.worli3-single-grid {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  background-color: #ffffff;
+  border: 1px solid #ffffff;
+  gap: 1px;
+}
+
+.worli3-single-row {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr) 1.8fr 1.8fr;
+  gap: 1px;
+  width: 100%;
+}
+
+.worli3-cell {
+  background-color: #5aa3d6;
+  height: 68px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  user-select: none;
+  transition: background-color 0.15s;
+  position: relative;
+  text-align: center;
+  padding: 2px 4px;
+}
+
+.worli3-cell:hover {
+  background-color: #4b97cc;
+}
+
+.worli3-cell.selected {
+  background-color: #28a745 !important;
+  color: #ffffff !important;
+}
+
+.worli3-cell-3d {
+  font-family: "Casino 3D Marquee Regular", Impact, "Arial Black", sans-serif;
+  font-size: 38px;
+  line-height: 1;
+  color: #0a3e68;
+  letter-spacing: 0.5px;
+}
+
+.worli3-cell-title {
+  font-family: "Casino 3D Marquee Regular", Impact, "Arial Black", sans-serif;
+  font-size: 22px;
+  line-height: 1.1;
+  color: #0a3e68;
+  letter-spacing: 0.5px;
+}
+
+.worli3-cell-sub {
+  font-family: "Roboto Condensed", -apple-system, BlinkMacSystemFont, Arial,
+    sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  color: #0a3e68;
+  margin-top: 3px;
+  letter-spacing: 0.5px;
+}
+
+.worli3-cell.selected .worli3-cell-3d,
+.worli3-cell.selected .worli3-cell-title,
+.worli3-cell.selected .worli3-cell-sub {
+  color: #ffffff !important;
+}
+
+/* Jodi 10x10 Grid */
+.worli3-jodi-grid {
+  display: grid;
+  grid-template-columns: repeat(10, 1fr);
+  gap: 1px;
+  width: 100%;
+  background-color: #ffffff;
+  border: 1px solid #ffffff;
+}
+
+.worli3-jodi-cell {
+  background-color: #5aa3d6;
+  height: 42px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Casino 3D Marquee Regular", Impact, "Arial Black", sans-serif;
+  font-size: 20px;
+  color: #0a3e68;
+  cursor: pointer;
+  transition: background-color 0.15s;
+}
+
+.worli3-jodi-cell:hover {
+  background-color: #4b97cc;
+}
+
+.worli3-jodi-cell.selected {
+  background-color: #28a745 !important;
+  color: #ffffff !important;
+}
+
+/* Bottom Last Result Section */
+.worli3-bottom-result {
+  width: 100%;
+  background-color: #ffffff;
+  border-top: 1px solid #cfd8dc;
+  overflow: hidden;
+}
+
+.worli3-result-header {
+  background-color: #455a64;
+  color: #ffffff;
+  padding: 6px 12px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.worli3-result-link {
+  color: #90caf9;
+  font-size: 11.5px;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.worli3-result-link:hover {
+  color: #ffffff;
+}
+
+.worli3-location-buttons {
+  display: flex;
+  align-items: center;
+  justify-content: end;
+  gap: 8px;
+  padding: 8px 10px;
+  flex-wrap: wrap;
+  background-color: #ffffff;
+}
+
+.worli3-location-btn {
+  background-color: #d2d9de;
+  color: #2c3e50;
+  border: 1px solid #b0bec5;
+  border-radius: 3px;
+  padding: 4px 14px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.15s, color 0.15s;
+}
+
+.worli3-location-btn:hover {
+  background-color: #c2c9ce;
+}
+
+.worli3-location-btn.active {
+  background-color: #283647 !important;
+  color: #ffffff !important;
+  border-color: #1f2d3d !important;
+  font-weight: 700;
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 768px) {
+  .worli3-body-layout {
+    flex-direction: column;
+  }
+
+  .worli3-sidebar-tabs {
+    width: 100%;
+    flex: none;
+    flex-direction: row;
+    overflow-x: auto;
+    border-right: none;
+    border-bottom: 1px solid #cfd8dc;
+    scrollbar-width: none;
+  }
+
+  .worli3-sidebar-tabs::-webkit-scrollbar {
+    display: none;
+  }
+
+  .worli3-tab-item {
+    white-space: nowrap;
+    border-bottom: none;
+    border-right: 1px solid #cfd8dc;
+    flex: 0 0 auto;
+    padding: 0 10px;
+  }
+
+  .worli3-single-row {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .worli3-cell {
+    height: 56px;
+  }
+
+  .worli3-cell-3d {
+    font-size: 26px;
+  }
+
+  .worli3-cell-title {
+    font-size: 18px;
+  }
+}

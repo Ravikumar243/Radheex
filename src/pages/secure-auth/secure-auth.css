@@ -1,0 +1,103 @@
+.report-page {
+  width: 100%;
+}
+.report-page .card {
+  margin-bottom: 10px;
+  border-top: 0;
+  border-radius: 0 !important;
+  border: 0;
+}
+.card-body {
+  padding: 6px;
+}
+.card {
+  box-shadow: 0 0 5px #a4a4a4;
+  border: 0;
+}
+.card-header {
+  border-radius: 0 !important;
+}
+.card-header span {
+  font-size: 20px;
+  font-weight: 400 !important;
+}
+
+.form-control:focus,
+.form-select:focus,
+.form-control:hover,
+.form-select:hover,
+.form-control:active,
+.form-select:active {
+  box-shadow: none;
+  border-color: var(--input-border-hover) !important;
+}
+.report-page .table-responsive {
+  min-height: calc(100vh - 350px);
+}
+.secure-auth .nav-tabs {
+  border-bottom: 0;
+  width: auto;
+  display: inline-flex;
+  margin: 20px auto;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  overflow: hidden;
+}
+.secure-auth .nav-tabs .nav-link {
+  color: #333;
+  background-color: #f5f5f5;
+  border: none !important;
+  padding: 12px 24px;
+  font-size: 14px;
+  font-weight: 500;
+  border-radius: 0;
+  cursor: pointer;
+  width: auto;
+}
+.secure-auth .nav-tabs .nav-link.active {
+  background-color: #fff;
+  color: #000;
+}
+.secure-auth .nav-tabs .nav-item {
+  padding: 0;
+  flex: none;
+}
+.secure-auth .nav-tabs .nav-item:not(:last-child) {
+  border-right: 1px solid #ccc;
+}
+.secure-auth .verify-code {
+  background-color: #3c4852;
+  color: #fff;
+  font-size: 45px;
+  font-weight: 500;
+  letter-spacing: 24px;
+  padding: 16px 20px 16px 44px; /* 20px right padding + 24px letter-spacing for perfect alignment */
+  border-radius: 8px;
+  display: inline-block;
+  font-family: monospace, sans-serif;
+  text-align: center;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  margin: 15px auto;
+}
+.report-page .secure-auth .btn {
+  height: auto;
+  display: flex;
+  flex-wrap: wrap;
+  margin: 0 auto;
+}
+.report-page .secure-auth .login-password {
+  display: flex;
+  justify-content: center;
+}
+.report-page .secure-auth .login-password {
+  display: flex;
+  justify-content: center;
+}
+.report-page .secure-auth .login-password button {
+  display: inline-block;
+  margin: 0 10px;
+  border-radius: 0px;
+}
+.report-page .secure-auth .login-password input {
+  width: auto;
+}

@@ -1,0 +1,301 @@
+.market-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  padding: 0;
+}
+
+.market-main {
+  background: var(--bg-table);
+}
+
+.market-header,
+.market-row {
+  border-bottom: 0.01em solid var(--table-border);
+}
+
+.market-nation-detail {
+  width: calc(100% - 480px);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  padding: 0 2px;
+  font-size: 14px;
+}
+
+.market-header .market-odd-box {
+  min-height: 28px;
+}
+
+.market-odd-box {
+  width: 80px;
+  padding: 2px 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  border-left: 1px solid var(--table-border);
+  cursor: pointer;
+  min-height: 34px;
+}
+
+.market-row {
+  background-color: var(--bg-table-row);
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.back2 {
+  background-color: #72bbef7f !important;
+}
+
+.back1 {
+  background-color: #72bbefbf !important;
+}
+
+.lay1 {
+  background-color: #faa9babf !important;
+}
+
+.lay2 {
+  background-color: #faa9ba7f !important;
+}
+
+.no-border {
+  border: 0 !important;
+}
+
+.market-odd-box .market-odd {
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 0;
+  line-height: 1;
+}
+
+.market-odd-box .market-volume {
+  font-size: 12px;
+  font-weight: 100;
+  line-height: 1;
+}
+
+.market-nation-detail .market-nation-name {
+  font-weight: 400;
+  max-width: 100%;
+  width: 100%;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  overflow: hidden;
+  display: inline-block;
+  line-height: normal;
+}
+
+.market-11 .market-nation-detail,
+.market-2 .market-nation-detail {
+  width: calc(100% - 160px);
+}
+
+.market-11 .empty-box,
+.market-2 .empty-box {
+  display: none !important;
+}
+
+/* Racing styles */
+.racing-runner-container {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  min-width: 0;
+  padding: 4px 0;
+}
+
+.racing-left-col {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-width: 24px;
+}
+
+.racing-checkbox {
+  margin: 0;
+  width: 14px;
+  height: 14px;
+  cursor: pointer;
+}
+
+.racing-draw {
+  font-size: 11px;
+  color: #333;
+  margin-top: 1px;
+  font-weight: 500;
+  line-height: 1;
+}
+
+.racing-silk-img {
+  width: 30px;
+  height: 24px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+.racing-details-col {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 2px;
+  flex: 1;
+  min-width: 0;
+}
+
+.racing-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  margin-top: 2px;
+}
+
+.racing-badge {
+  background-color: #d1d5db;
+  color: #1f2937;
+  padding: 1px 6px;
+  border-radius: 3px;
+  font-size: 11px;
+  font-weight: 500;
+  white-space: nowrap;
+  display: inline-flex;
+  align-items: center;
+}
+
+.racing-badge strong {
+  font-weight: 700;
+  margin-right: 3px;
+  color: #000;
+}
+
+.racing-details-col .market-nation-name {
+  font-size: 14px;
+  font-weight: 700;
+  color: #111;
+}
+
+@media only screen and (max-width: 767px) {
+
+  .market-header .market-nation-detail,
+  .market-row .market-nation-detail,
+  .market-nation-detail {
+    width: calc(100% - 40%) !important;
+    max-width: calc(100% - 40%) !important;
+    flex: 0 0 calc(100% - 40%) !important;
+    min-width: 0 !important;
+    overflow: hidden;
+  }
+
+  .market-odd-box {
+    width: 20% !important;
+    max-width: 20% !important;
+    flex: 0 0 20% !important;
+  }
+
+  .MatchTableNew.has-multiple-odds .market-header .market-nation-detail,
+  .MatchTableNew.has-multiple-odds .market-row .market-nation-detail {
+    width: 34% !important;
+    max-width: 34% !important;
+    flex: 0 0 34% !important;
+  }
+
+  .MatchTableNew.has-multiple-odds .market-header .market-odd-box.back {
+    width: var(--mobile-back-width) !important;
+    max-width: var(--mobile-back-width) !important;
+    flex: 0 0 var(--mobile-back-width) !important;
+  }
+
+  .MatchTableNew.has-multiple-odds .market-header .market-odd-box.lay {
+    width: var(--mobile-lay-width) !important;
+    max-width: var(--mobile-lay-width) !important;
+    flex: 0 0 var(--mobile-lay-width) !important;
+  }
+
+  .MatchTableNew.has-three-odds-each .market-header .mobile-header-spacer {
+    display: flex !important;
+    width: var(--mobile-odd-cell-width) !important;
+    max-width: var(--mobile-odd-cell-width) !important;
+    flex: 0 0 var(--mobile-odd-cell-width) !important;
+  }
+
+  .MatchTableNew.has-three-odds-each .market-header .market-odd-box.back,
+  .MatchTableNew.has-three-odds-each .market-header .market-odd-box.lay {
+    width: var(--mobile-odd-cell-width) !important;
+    max-width: var(--mobile-odd-cell-width) !important;
+    flex: 0 0 var(--mobile-odd-cell-width) !important;
+  }
+
+  .MatchTableNew.has-multiple-odds .market-row > .market-odd-box {
+    width: var(--mobile-odd-cell-width) !important;
+    max-width: var(--mobile-odd-cell-width) !important;
+    flex: 0 0 var(--mobile-odd-cell-width) !important;
+  }
+
+  .MatchTableNew.has-multiple-odds .market-odd-box.mobile-extra-odd {
+    display: flex !important;
+  }
+
+  .market-row>.market-odd-box[style*="flex: 1"] {
+    width: 40% !important;
+    max-width: 40% !important;
+    flex: 0 0 40% !important;
+  }
+
+  .racing-runner-container {
+    display: flex;
+    align-items: flex-start;
+    gap: 4px;
+    width: 100%;
+    min-width: 0;
+    padding: 2px 0;
+  }
+
+  .racing-left-col {
+    min-width: 20px;
+    padding-top: 2px;
+  }
+
+  .racing-silk-img {
+    width: 20px;
+    height: 20px;
+    margin-top: 2px;
+  }
+
+  .racing-details-col {
+    flex: 1;
+    min-width: 0;
+    overflow: hidden;
+  }
+
+  .racing-details-col .market-nation-name {
+    font-size: 13px !important;
+    font-weight: 700 !important;
+    color: #111 !important;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    display: block !important;
+    width: 100% !important;
+    max-width: 100% !important;
+  }
+
+  .racing-badges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2px;
+    margin-top: 2px;
+  }
+
+  .racing-badge {
+    font-size: 9.5px;
+    padding: 1px 4px;
+    border-radius: 2px;
+    line-height: 1.1;
+  }
+}

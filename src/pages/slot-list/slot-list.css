@@ -1,0 +1,390 @@
+.slot-page {
+  width: 100% !important;
+  min-width: 0 !important;
+  max-width: 100% !important;
+  min-height: calc(100vh - 120px);
+  background-color: #0b1a28 !important;
+  display: flex !important;
+  flex-direction: column !important;
+  box-sizing: border-box !important;
+  overflow-x: hidden;
+}
+
+.slot-page-main {
+  width: 100% !important;
+  min-width: 0 !important;
+  max-width: 100% !important;
+  background-color: #0b1a28 !important;
+  box-sizing: border-box !important;
+}
+
+/* Brands horizontal scrollable header bar (game_provider) */
+.brands-header-bar {
+  display: flex;
+  align-items: stretch;
+  background-color: #1a2d40;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  height: 38px;
+  position: relative;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.brands-scroll-btn {
+  background: #233b52;
+  border: none;
+  color: #ffffff;
+  width: 32px;
+  min-width: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  z-index: 2;
+  transition: background-color 0.2s ease;
+  font-size: 13px;
+  font-weight: bold;
+  user-select: none;
+}
+
+.brands-scroll-btn:hover {
+  background: #2f4c68;
+}
+
+.brands-track {
+  display: flex;
+  align-items: stretch;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  scrollbar-width: none; /* Firefox */
+  -ms-overflow-style: none; /* IE/Edge */
+  flex: 1;
+}
+
+.brands-track::-webkit-scrollbar {
+  display: none; /* Chrome/Safari */
+}
+
+/* 10-11 brand options visible in the scrollable bar */
+.brand-tab-btn {
+  background: #1a2d40;
+  color: #ffffff;
+  border: none;
+  flex: 0 0 calc(100% / 10.8);
+  min-width: calc(100% / 11.5);
+  height: 100%;
+  padding: 0 8px;
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  border-right: 1px solid rgba(255, 255, 255, 0.08);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  box-sizing: border-box;
+}
+
+.brand-tab-btn span {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 100%;
+}
+
+.brand-tab-btn:hover {
+  background-color: #243d56;
+  color: #ffffff;
+}
+
+.brand-tab-btn.active {
+  background-color: #2b455f !important;
+  color: #ffffff !important;
+  box-shadow: inset 0 -2px 0 #52a7e0;
+}
+
+@media (max-width: 1400px) {
+  .brand-tab-btn {
+    flex: 0 0 calc(100% / 9.5);
+    min-width: calc(100% / 10);
+  }
+}
+
+@media (max-width: 1100px) {
+  .brand-tab-btn {
+    flex: 0 0 calc(100% / 7.5);
+    min-width: calc(100% / 8);
+  }
+}
+
+@media (max-width: 768px) {
+  .brand-tab-btn {
+    flex: 0 0 calc(100% / 4.5);
+    min-width: calc(100% / 5);
+  }
+}
+
+@media (max-width: 480px) {
+  .brand-tab-btn {
+    flex: 0 0 calc(100% / 3.2);
+    min-width: calc(100% / 3.5);
+  }
+}
+
+/* Category sub-bar (Slot Game, Table Game, Fish Game, Crash Game) */
+.slot-category-bar {
+  display: flex;
+  align-items: center;
+  background-color: #4fa2dc;
+  height: 36px;
+  width: 100%;
+  box-sizing: border-box;
+  overflow-x: auto;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  padding: 0 4px;
+}
+
+.slot-category-bar::-webkit-scrollbar {
+  display: none;
+}
+
+.slot-category-tab {
+  background: transparent;
+  color: #ffffff;
+  border: none;
+  padding: 0 16px;
+  height: 100%;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  display: flex;
+  align-items: center;
+  white-space: nowrap;
+  flex-shrink: 0;
+  user-select: none;
+}
+
+.slot-category-tab:hover {
+  color: #ffffff;
+  background-color: rgba(255, 255, 255, 0.12);
+}
+
+.slot-category-tab.active {
+  background-color: rgba(0, 0, 0, 0.16) !important;
+  color: #ffffff !important;
+}
+
+/* Live Game TV Section */
+.slot-live-tv-container {
+  width: 100%;
+  margin-bottom: 10px;
+}
+
+.slot-live-tv-header {
+  background-color: #055781;
+  color: #fff;
+  padding: 10px 15px;
+  font-size: 16px;
+  font-weight: 600;
+  border-top-left-radius: 4px;
+  border-top-right-radius: 4px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.slot-live-tv-close {
+  background: transparent;
+  border: none;
+  color: #fff;
+  font-size: 22px;
+  cursor: pointer;
+  font-weight: bold;
+  line-height: 1;
+}
+
+.slot-live-tv-iframe-box {
+  width: 100%;
+  height: 70vh;
+  min-height: 480px;
+  border: 1px solid #1a2a3a;
+  border-bottom-left-radius: 4px;
+  border-bottom-right-radius: 4px;
+  overflow: hidden;
+  background-color: #000;
+}
+
+.slot-live-tv-iframe-box iframe {
+  width: 100%;
+  height: 100%;
+  border: none;
+  display: block;
+}
+
+/* Slot Games Grid - 6 to 7 image cards across */
+.slot-games-wrapper {
+  width: 100% !important;
+  min-width: 0 !important;
+  max-width: 100% !important;
+  padding: 4px !important;
+  box-sizing: border-box !important;
+}
+
+.slot-games-grid {
+  display: grid !important;
+  grid-template-columns: repeat(7, minmax(0, 1fr)) !important;
+  gap: 4px !important;
+  width: 100% !important;
+  min-width: 0 !important;
+  max-width: 100% !important;
+  box-sizing: border-box !important;
+}
+
+@media (max-width: 1280px) {
+  .slot-games-grid {
+    grid-template-columns: repeat(6, minmax(0, 1fr)) !important;
+  }
+}
+
+@media (max-width: 991px) {
+  .slot-games-grid {
+    grid-template-columns: repeat(5, minmax(0, 1fr)) !important;
+  }
+}
+
+@media (max-width: 767px) {
+  .slot-games-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+    gap: 3px !important;
+  }
+}
+
+@media (max-width: 576px) {
+  .slot-games-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  }
+}
+
+@media (max-width: 400px) {
+  .slot-games-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+}
+
+/* Slot Game Tile Card */
+.slot-game-card {
+  position: relative !important;
+  width: 100% !important;
+  min-width: 0 !important;
+  max-width: 100% !important;
+  aspect-ratio: 1 / 1 !important;
+  border-radius: 4px !important;
+  overflow: hidden !important;
+  cursor: pointer !important;
+  background: #111d28;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  user-select: none;
+  box-sizing: border-box !important;
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
+}
+
+.slot-game-card:hover {
+  transform: translateY(-2px) scale(1.02);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.6);
+  z-index: 5;
+}
+
+.slot-game-image {
+  width: 100% !important;
+  height: 100% !important;
+  min-width: 0 !important;
+  max-width: 100% !important;
+  min-height: 0 !important;
+  max-height: 100% !important;
+  object-fit: cover !important;
+  display: block !important;
+}
+
+.slot-game-badge {
+  position: absolute;
+  top: 3px;
+  right: 4px;
+  background: rgba(0, 0, 0, 0.45);
+  color: #ffd700;
+  font-size: 10px;
+  font-weight: 800;
+  padding: 1px 4px;
+  border-radius: 2px;
+  backdrop-filter: blur(4px);
+  z-index: 2;
+  letter-spacing: 0.5px;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.9);
+  pointer-events: none;
+}
+
+.slot-game-overlay-title {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 4px 6px;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.85) 0%, rgba(0, 0, 0, 0.3) 70%, transparent 100%);
+  color: #ffffff;
+  font-size: 11px;
+  font-weight: 600;
+  text-align: center;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  z-index: 2;
+  pointer-events: none;
+}
+
+.slot-game-card-fallback {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #162a3d 0%, #0d1a26 100%);
+  color: #ffffff;
+  padding: 8px;
+  text-align: center;
+}
+
+.slot-game-card-fallback i {
+  font-size: 22px;
+  color: #0088cc;
+  margin-bottom: 4px;
+}
+
+.slot-game-card-fallback span {
+  font-size: 10px;
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+.slot-game-loading-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.65);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+  backdrop-filter: blur(2px);
+}
+
+@media (max-width: 768px) {
+  .slot-live-tv-iframe-box {
+    height: 55vh;
+    min-height: 280px;
+  }
+}

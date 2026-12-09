@@ -1,0 +1,126 @@
+.table-text-details {
+  color: var(--text-table);
+  display: -webkit-box;
+  -webkit-line-clamp: 2; /* number of lines */
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+/* Horse Racing Country Tabs */
+.horse-country-tabs-container {
+  display: flex;
+  background-color: #0e375f; /* Deep blue background matching header/navigation themes */
+  padding: 6px;
+  gap: 4px;
+  border-radius: 4px 4px 0 0;
+}
+
+.horse-country-tab {
+  background: #cccccc;
+  color: #333333;
+  border: none;
+  padding: 6px 16px;
+  font-weight: 600;
+  font-size: 0.85rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  min-width: 50px;
+  text-align: center;
+  border-radius: 4px;
+}
+
+.horse-country-tab.active {
+  background-color: #0d6efd; /* Highlighted primary blue for active country */
+  color: #ffffff;
+}
+
+.horse-country-tab:hover:not(.active) {
+  background: #dddddd;
+}
+
+/* Horse Racing Meetings Container */
+.horse-meetings-container {
+  display: flex;
+  flex-direction: column;
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-top: none;
+  border-radius: 0 0 4px 4px;
+}
+
+.horse-meeting-row {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  padding: 12px 20px;
+  border-bottom: 1px solid #eeeeee;
+  transition: background-color 0.15s ease;
+}
+
+.horse-meeting-row:last-child {
+  border-bottom: none;
+}
+
+.horse-meeting-row:hover {
+  background-color: #f8fafc;
+}
+
+.horse-meeting-left {
+  display: flex;
+  align-items: center;
+  width: 250px; /* Fixed width to align race times horizontally */
+  flex-shrink: 0;
+}
+
+.horse-meeting-icon {
+  color: #64748b;
+  font-size: 1rem;
+  margin-right: 8px;
+  display: inline-flex;
+  align-items: center;
+}
+
+.horse-meeting-name {
+  color: #333333;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.horse-races-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.horse-race-time-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #cccccc;
+  color: #333333;
+  border: 1px solid #bbbbbb;
+  padding: 6px 14px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.15s ease;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.horse-race-time-btn:hover {
+  background-color: #0d6efd;
+  border-color: #0d6efd;
+  color: #ffffff;
+}
+
+@media (max-width: 768px) {
+  .horse-meeting-row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+  .horse-meeting-left {
+    width: 100%;
+  }
+}

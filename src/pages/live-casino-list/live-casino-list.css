@@ -1,0 +1,319 @@
+.live-casino-page {
+  width: 100%;
+  min-height: 100vh;
+  background-color: #0b0f19;
+}
+
+.live-casino-container {
+  width: 100%;
+}
+
+/* Level-1 Brand Tabs Bar */
+.live-casino-brands-bar {
+  background-color: #173868;
+  display: flex;
+  align-items: center;
+  overflow-x: auto;
+  scrollbar-width: none;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.2);
+}
+
+.live-casino-brands-bar::-webkit-scrollbar {
+  display: none;
+}
+
+.live-casino-brand-tab {
+  padding: 10px 22px;
+  background: transparent;
+  border: none;
+  color: #ffffff;
+  font-size: 13.5px;
+  font-weight: 700;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: all 0.2s ease;
+  letter-spacing: 0.3px;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.live-casino-brand-tab:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+  color: #ffffff;
+}
+
+.live-casino-brand-tab.active {
+  background-color: #0076a8;
+  color: #ffffff;
+}
+
+/* Level-2 Sub-Tabs Bar */
+.live-casino-subtabs-bar {
+  background-color: #3b8fc7;
+  display: flex;
+  align-items: center;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.live-casino-subtabs-bar::-webkit-scrollbar {
+  display: none;
+}
+
+.live-casino-subtab {
+  padding: 8px 20px;
+  background: transparent;
+  border: none;
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: all 0.2s ease;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.live-casino-subtab:hover {
+  background-color: rgba(0, 0, 0, 0.12);
+  color: #ffffff;
+}
+
+.live-casino-subtab.active {
+  background-color: #0963a0;
+  color: #ffffff;
+  font-weight: 700;
+}
+
+/* Games Grid Container */
+.live-casino-games-container {
+  background-color: #000000;
+  padding: 8px;
+  min-height: calc(100vh - 180px);
+}
+
+/* 7 columns across on desktop matching screenshot */
+.live-casino-games-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 6px;
+}
+
+@media (max-width: 1400px) {
+  .live-casino-games-grid {
+    grid-template-columns: repeat(6, 1fr);
+  }
+}
+
+@media (max-width: 1100px) {
+  .live-casino-games-grid {
+    grid-template-columns: repeat(5, 1fr);
+  }
+}
+
+@media (max-width: 850px) {
+  .live-casino-games-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  .live-casino-games-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 4px;
+  }
+}
+
+@media (max-width: 440px) {
+  .live-casino-games-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 4px;
+  }
+}
+
+/* Game Card */
+.live-casino-card {
+  position: relative;
+  background-color: #000000;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 2px;
+  overflow: hidden;
+  aspect-ratio: 16 / 9;
+  cursor: pointer;
+  transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+  user-select: none;
+}
+
+.live-casino-card:hover {
+  transform: scale(1.025);
+  border-color: #ffcc00;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.8);
+  z-index: 2;
+}
+
+.live-casino-card-img {
+  width: 100%;
+  height: 100%;
+  object-fit: fill;
+  display: block;
+}
+
+/* Card Visual Fallback */
+.live-casino-card-fallback {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #151a24 0%, #0d1118 100%);
+  color: #a0aec0;
+  padding: 8px;
+  text-align: center;
+}
+
+.live-casino-card-fallback i {
+  font-size: 26px;
+  margin-bottom: 6px;
+  color: #ffcc00;
+}
+
+.live-casino-card-fallback span {
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: #ffffff;
+}
+
+/* Top Left Provider Watermark */
+.live-casino-card-watermark {
+  position: absolute;
+  top: 4px;
+  left: 6px;
+  font-size: 8.5px;
+  font-weight: 800;
+  color: rgba(255, 255, 255, 0.75);
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.9);
+  text-transform: lowercase;
+  letter-spacing: 0.5px;
+  pointer-events: none;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  gap: 3px;
+}
+
+.live-casino-card-watermark::before {
+  content: "👑";
+  font-size: 8px;
+}
+
+/* Top Right Flag Badge */
+.live-casino-card-flag {
+  position: absolute;
+  top: 4px;
+  right: 6px;
+  font-size: 12px;
+  z-index: 1;
+  filter: drop-shadow(0 1px 2px rgba(0, 0, 0, 0.8));
+  pointer-events: none;
+}
+
+/* Bottom Title Banner - smoothly appears on hover */
+.live-casino-card-title {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.9) 0%, rgba(0, 0, 0, 0.4) 60%, transparent 100%);
+  padding: 4px 6px;
+  text-align: center;
+  font-size: 10.5px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+  color: #ffffff;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  opacity: 0;
+  transition: opacity 0.2s ease;
+  pointer-events: none;
+  z-index: 2;
+}
+
+.live-casino-card:hover .live-casino-card-title {
+  opacity: 1;
+}
+
+.live-casino-card-title.gold {
+  color: #ffcc00;
+}
+
+.live-casino-card-title.green {
+  color: #00ff66;
+}
+
+/* Loading Overlay for Card */
+.live-casino-loading-overlay {
+  position: absolute;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.7);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 3;
+}
+
+/* Live TV Iframe Container */
+.live-casino-tv-container {
+  background: #11141c;
+  border: 1px solid #1a2538;
+  border-radius: 4px;
+  margin: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.6);
+}
+
+.live-casino-tv-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 14px;
+  background: #173868;
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 13px;
+}
+
+.live-casino-tv-close {
+  background: none;
+  border: none;
+  color: #ffffff;
+  font-size: 20px;
+  line-height: 1;
+  cursor: pointer;
+  padding: 0 4px;
+}
+
+.live-casino-tv-close:hover {
+  color: #ff4757;
+}
+
+.live-casino-tv-iframe-box {
+  position: relative;
+  width: 100%;
+  height: 65vh;
+  min-height: 420px;
+}
+
+.live-casino-tv-iframe-box iframe {
+  width: 100%;
+  height: 100%;
+  border: none;
+  display: block;
+}

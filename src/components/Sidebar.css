@@ -1,0 +1,229 @@
+.sidebar-wrapper {
+  padding: 0;
+  min-height: calc(100vh - 175px);
+  width: 280px;
+}
+/* 
+.main-section {
+  margin-bottom: 5px;
+} */
+.main-header {
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  position: relative;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 5px;
+  cursor: pointer;
+}
+.main-body {
+  background: var(--sidebar-menu-link-bg);
+}
+.accordion-item {
+  background: var(--sidebar-menu-link-bg);
+  color: var(--sidebar-menu-link-color);
+  border-bottom: 1px solid var(--sidebar-menu-link-border);
+  font-weight: 400;
+  font-size: 14px;
+  padding: 2px 15px;
+}
+.accordion-header {
+  background: var(--sidebar-menu-link-bg);
+  color: var(--sidebar-menu-link-color);
+  border-bottom: 1px solid var(--sidebar-menu-link-border);
+  font-weight: 400;
+  font-size: 14px;
+  padding: 2px 15px;
+  display: flex;
+  /* gap: 5px; */
+  cursor: pointer;
+}
+.level-1 .accordion-header a {
+  font-weight: 500;
+  color: var(--sidebar-menu-link-color);
+}
+.level-0 .accordion-header a {
+  font-weight: 500;
+  color: var(--sidebar-menu-link-color);
+}
+
+/* .level-2 .accordion-header {
+  font-style: italic;
+} */
+.accordion-body .level-1 {
+  padding-left: 15px;
+  border-bottom: 1px solid var(--sidebar-menu-link-border);
+}
+.accordion-body .level-1 .accordion-header {
+  border-bottom: unset;
+}
+.accordion-body .level-1 .accordion-body .accordion-item {
+  border-bottom: unset;
+  padding-left: 30px;
+}
+
+.accordion-item {
+  padding: 3px 0 3px 15px;
+}
+.accordion-item-normal {
+  padding: 2px 15px !important;
+  cursor: pointer;
+}
+
+/* Custom Nested Tree Structure Styles */
+.tree-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.tree-item {
+  position: relative;
+  list-style: none;
+}
+
+/* Branch vertical line */
+.tree-vertical-line {
+  position: absolute;
+  width: 1px;
+  left: -10px;
+  top: 0px;
+  background-color: var(--bg-primary);
+}
+
+/* Branch horizontal line */
+.tree-horizontal-line {
+  position: absolute;
+  height: 1px;
+  left: -10px;
+  width: 10px;
+  top: 17px;
+  background-color: var(--bg-primary);
+}
+
+/* Bridge line connecting parent to nested children */
+.tree-bridge-line {
+  position: absolute;
+  width: 1px;
+  z-index: 10;
+  left: 10px;
+  top: 17px;
+  bottom: 0px;
+  background-color: var(--bg-primary);
+}
+
+/* Node link or header container */
+.tree-node-wrapper {
+  display: flex;
+  align-items: center;
+  min-height: 34px;
+  cursor: pointer;
+  font-size: 14px;
+  color: var(--sidebar-menu-link-color, #74788d);
+  border-radius: 2px;
+  padding: 6px 12px 6px 6px;
+  user-select: none;
+  transition: all 0.2s ease-in-out;
+  text-decoration: none !important;
+}
+
+.tree-node-wrapper:hover {
+  background-color: rgba(56, 125, 190, 0.1);
+  color: var(--bg-primary) !important;
+}
+
+.tree-node-wrapper.active {
+  background-color: rgba(56, 125, 190, 0.15);
+  font-weight: 600;
+  color: var(--bg-primary) !important;
+}
+
+/* Blue dot next to label */
+.tree-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  margin-right: 12px;
+  flex-shrink: 0;
+  background-color: var(--bg-primary);
+}
+
+.tree-label {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-weight: 500;
+}
+
+.tree-toggle-icon {
+  margin-left: auto;
+  color: #74788d;
+  font-weight: bold;
+  font-size: 16px;
+}
+
+@keyframes sidebar-blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.2; }
+}
+
+.sidebar-blink-item {
+  animation: sidebar-blink 1.2s infinite ease-in-out;
+}
+
+.accordion-item-normal.active,
+.accordion-item-normal.selected {
+  background-color: #ffffff !important;
+  color: #1a2a3a !important;
+  font-weight: 600 !important;
+}
+
+.sidebar-search-results {
+  min-height: 100px;
+  max-height: 220px;
+  overflow-y: auto;
+  background: #fff;
+  color: #111;
+}
+
+.sidebar-search-group-title {
+  padding: 4px 6px;
+  background: #4b5c6c;
+  color: #fff;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.sidebar-search-event {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 4px 6px;
+  border-bottom: 1px solid #ddd;
+  color: #111;
+  font-size: 11px;
+  line-height: 1.25;
+  text-decoration: none;
+}
+
+.sidebar-search-event:hover {
+  background: #f2f2f2;
+  color: #111;
+}
+
+.sidebar-search-event-time {
+  color: #555;
+  font-size: 10px;
+}
+
+.sidebar-search-empty {
+  min-height: 100px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #555;
+  font-size: 12px;
+}
+

@@ -1,0 +1,87 @@
+/* index.css */
+@import "@fontsource/roboto-condensed/300.css";
+@import "@fontsource/roboto-condensed/400.css";
+@import "@fontsource/roboto-condensed/700.css";
+@import "bootstrap/dist/css/bootstrap.min.css";
+@import "@fortawesome/fontawesome-free/css/all.min.css";
+@import "react-datepicker/dist/react-datepicker.css";
+
+/* your overrides */
+@import "./globals.css";
+@import "./responsive.css";
+@import "tailwindcss" prefix(tw);
+
+#playerDiv{
+    width: 100% !important;
+    height: revert-layer !important;
+    overflow: hidden;
+    position: relative;
+    background-color: black;
+}
+.nav-pills .nav-link {
+  background-color: var(--bg-sidebar);
+  color: var(--text-sidebar);
+  border-radius: 0;
+  -webkit-border-radius: 0;
+  -moz-border-radius: 0;
+  -ms-border-radius: 0;
+  -o-border-radius: 0;
+  border-right: 1px solid var(--bg-secondary);
+  font-weight: 500;
+  font-size: 16px;
+  text-align: center;
+  line-height: 1;
+  cursor: pointer;
+  white-space: nowrap;
+}
+.nav-pills .nav-link.active,
+.nav-pills .show > .nav-link {
+  background-color: var(--bg-secondary);
+  color: var(--text-secondary);
+}
+
+.modal .table td,
+.modal .table th {
+  white-space: nowrap;
+  vertical-align: middle;
+}
+.aviator-icon {
+  width: 32px;
+  height: 16px;
+  animation: blink 1s infinite;
+}
+
+@keyframes blink {
+  0%, 100% {
+    opacity: 1;
+  }
+
+  50% {
+    opacity: 0.2;
+  }
+}
+.card-wrapper {
+  display: inline-block;
+  border-radius: 8px;
+  transition: all 0.25s ease;
+}
+
+.selected-card {
+  box-shadow: 0 0 0 3px #ffd700, 0 0 12px rgba(255, 215, 0, 0.9);
+  border-radius: 8px;
+  transform: scale(1.05);
+  animation: selectedPulse 1s infinite alternate;
+}
+
+.selected-card .card-img {
+  border-radius: 8px;
+}
+
+@keyframes selectedPulse {
+  from {
+    box-shadow: 0 0 0 3px #ffd700, 0 0 8px rgba(255, 215, 0, 0.6);
+  }
+  to {
+    box-shadow: 0 0 0 3px #ffd700, 0 0 18px rgba(255, 215, 0, 1);
+  }
+}
